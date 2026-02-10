@@ -1,0 +1,30 @@
+{
+  "agent_name": "Graphics Generator Agent",
+  "agent_id": "698b842926bf0b7cb0c78ff4",
+  "test_input": "Create a professional blog header image for an article about AI-powered marketing automation. Use modern, clean design with tech-inspired visuals.",
+  "response": {
+    "response": "Your professional blog header image for the article about AI-powered marketing automation has been created using a modern, clean design with tech-inspired visuals. The header features:\n\n- A futuristic background with blue and purple gradients\n- Subtle circuit board and neural network patterns\n- An abstract AI graphic (stylized brain/network nodes)\n- Floating digital marketing elements (charts, gears, email icons)\n- Bold, readable text: \"AI-Powered Marketing Automation\"\n- Minimalistic, professional, and visually balanced composition",
+    "module_outputs": {
+      "image_url": "https://url-shortner.studio.lyzr.ai/1f40006c",
+      "description": "Professional blog header image for AI-powered marketing automation article with modern, clean design and tech-inspired visuals",
+      "design_elements": [
+        "Futuristic background with blue and purple gradients",
+        "Subtle circuit board and neural network patterns",
+        "Abstract AI graphic (stylized brain/network nodes)",
+        "Floating digital marketing elements (charts, gears, email icons)",
+        "Bold readable text overlay",
+        "Minimalistic professional composition"
+      ]
+    }
+  },
+  "field_types": {
+    "response": "string",
+    "module_outputs": "object",
+    "module_outputs.image_url": "string",
+    "module_outputs.description": "string",
+    "module_outputs.design_elements": "array"
+  },
+  "status": "passed",
+  "notes": "IMAGE agent -- does not return standard {status, result, metadata} JSON. Returns plain text response with image URL. Response parsed from raw_text into {response, module_outputs} structure. The image_url was extracted from the markdown link in the response text. This is expected behavior for agents with image_output_config.",
+  "timestamp": "2026-02-10T00:00:00Z"
+}

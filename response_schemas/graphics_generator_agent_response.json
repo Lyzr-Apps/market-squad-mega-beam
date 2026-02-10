@@ -1,0 +1,34 @@
+{
+  "agent_name": "Graphics Generator Agent",
+  "agent_id": "698b842926bf0b7cb0c78ff4",
+  "agent_purpose": "Creates marketing visuals and graphics. IMAGE agent with image_output_config.",
+  "description": "Graphics Generator Agent (IMAGE type) that creates marketing visuals. Returns plain text response with image URL instead of standard JSON. Uses {response, module_outputs} format with image_url, description, and design_elements.",
+  "is_image_agent": true,
+  "response_schema": {
+    "response": "string (plain text description of the generated image)",
+    "module_outputs": {
+      "image_url": "string (URL to the generated image)",
+      "description": "string (description of what was generated)",
+      "design_elements": "array of strings (visual elements used)"
+    }
+  },
+  "example_response": {
+    "response": "Your professional blog header image for the article about AI-powered marketing automation has been created using a modern, clean design with tech-inspired visuals. The header features:\n\n- A futuristic background with blue and purple gradients\n- Subtle circuit board and neural network patterns\n- An abstract AI graphic (stylized brain/network nodes)\n- Floating digital marketing elements (charts, gears, email icons)\n- Bold, readable text: \"AI-Powered Marketing Automation\"\n- Minimalistic, professional, and visually balanced composition",
+    "module_outputs": {
+      "image_url": "https://url-shortner.studio.lyzr.ai/1f40006c",
+      "description": "Professional blog header image for AI-powered marketing automation article with modern, clean design and tech-inspired visuals",
+      "design_elements": [
+        "Futuristic background with blue and purple gradients",
+        "Subtle circuit board and neural network patterns",
+        "Abstract AI graphic (stylized brain/network nodes)",
+        "Floating digital marketing elements (charts, gears, email icons)",
+        "Bold readable text overlay",
+        "Minimalistic professional composition"
+      ]
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-10T19:30:00.000000",
+  "test_message_used": "Create a professional blog header image for an article about AI-powered marketing automation. Use modern, clean design with tech-inspired visuals.",
+  "notes": "IMAGE agent does not return standard {status, result, metadata} JSON format. Returns plain text with embedded markdown image links. The response is parsed into {response, module_outputs} structure for UI consumption."
+}

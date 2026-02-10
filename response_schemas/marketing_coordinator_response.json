@@ -1,0 +1,47 @@
+{
+  "agent_name": "Marketing Coordinator",
+  "agent_id": "698b843cc842cd45cda56f63",
+  "agent_purpose": "Orchestrates sub-agents (Content Writer, SEO Analyst, Graphics Generator) and aggregates marketing outputs into a complete package",
+  "description": "Marketing Coordinator (MANAGER type) that orchestrates Content Writer, SEO Analyst, and Graphics Generator sub-agents. Returns aggregated marketing package with content summary, SEO summary, graphics summary with image URLs, package status, quality notes, and recommendations.",
+  "is_manager_agent": true,
+  "managed_agents": ["698b840e26bf0b7cb0c78ff0", "698b841dc3d060e7fc69d0b3", "698b842926bf0b7cb0c78ff4"],
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "summary": "string",
+      "data": {
+        "content_summary": "string",
+        "seo_summary": "string",
+        "graphics_summary": "string",
+        "package_status": "string",
+        "quality_notes": "string",
+        "recommendations": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Complete marketing package for the blog post 'Sustainable Fashion Trends in 2025' targeting eco-conscious millennials. The package includes a detailed, casual-tone article, a comprehensive SEO analysis, and three modern visual assets designed for maximum engagement.",
+      "data": {
+        "content_summary": "A 787-word, casual-yet-informative blog post covers top sustainable fashion trends of 2025. It highlights circular fashion, low-impact dyes, tech transparency, regenerative materials, and slow fashion.",
+        "seo_summary": "SEO score: 78. Primary keywords: sustainable fashion trends, eco-friendly fashion, ethical clothing. Suggestions: strengthen keyword integration, optimize header hierarchy (use H2/H3), add images with alt text.",
+        "graphics_summary": "Three visuals generated: (1) Blog header with millennials wearing sustainable fashion in a green setting, (2) infographic showcasing trending eco-friendly materials, (3) top sustainable fashion brands visual.",
+        "package_status": "All components present, aligned, and cohesive. Ready for publication with only minor post-SEO tweaks suggested.",
+        "quality_notes": "The written content matches the casual voice and direct messaging preferred by millennials. Visuals are modern, vibrant, and thematically aligned.",
+        "recommendations": "Implement SEO suggestions: optimize header tags, incorporate keywords more naturally, add bullet points for improved readability, and ensure all visuals have descriptive alt text."
+      }
+    },
+    "metadata": {
+      "agent_name": "Marketing Coordinator",
+      "timestamp": "2024-06-09T13:42:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-10T19:30:00.000000",
+  "test_message_used": "Create a complete marketing package for a blog post about sustainable fashion trends in 2025. Content type: Blog Post. Target audience: eco-conscious millennials. Tone: Casual."
+}

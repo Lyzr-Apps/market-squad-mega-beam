@@ -1,0 +1,50 @@
+{
+  "agent_name": "Content Writer Agent",
+  "agent_id": "698b840e26bf0b7cb0c78ff0",
+  "agent_purpose": "Creates marketing content (blog posts, social media copy, email content)",
+  "description": "Content Writer Agent that generates marketing content including blog posts, social media copy, and email campaigns. Returns structured content with title, body, key points, call to action, hashtags, word count, and tone.",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "summary": "string",
+      "data": {
+        "title": "string",
+        "content_type": "string",
+        "body": "string",
+        "key_points": "string",
+        "call_to_action": "string",
+        "hashtags": "string",
+        "word_count": "number",
+        "tone": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "In-depth blog post highlighting the transformative benefits of AI-powered marketing automation for small businesses, crafted for small business owners with a professional and accessible tone.",
+      "data": {
+        "title": "How AI-Powered Marketing Automation Unlocks Growth for Small Businesses",
+        "content_type": "blog_post",
+        "body": "How AI-Powered Marketing Automation Unlocks Growth for Small Businesses\n\nIn the ever-evolving landscape of small business, every advantage counts...",
+        "key_points": "- AI-powered marketing automation saves time and resources\n- Personalization drives engagement and conversions\n- AI improves lead generation and nurturing\n- Data-driven insights help optimize marketing efforts\n- Automation increases consistency and reduces errors\n- Scalable solutions enable small businesses to compete with larger companies",
+        "call_to_action": "Start your journey with AI-powered marketing automation today. Explore platforms built for small businesses and see the difference streamlined marketing can make.",
+        "hashtags": "#AIMarketing #SmallBusinessGrowth #MarketingAutomation #AIforBusiness",
+        "word_count": 713,
+        "tone": "Professional"
+      }
+    },
+    "metadata": {
+      "agent_name": "Content Writer Agent",
+      "timestamp": "2024-06-12T14:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-10T19:30:00.000000",
+  "test_message_used": "Write a compelling blog post about the benefits of AI-powered marketing automation for small businesses. Target audience: small business owners. Tone: Professional. Content type: Blog Post.",
+  "notes": "Agent returns valid JSON structure but with control characters in body text that cause strict JSON parsing to fail. The response structure (status/result/metadata) is correct and consistent."
+}

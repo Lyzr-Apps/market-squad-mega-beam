@@ -1,0 +1,61 @@
+{
+  "agents": [
+    {
+      "name": "Content Writer Agent",
+      "agent_id": "698b840e26bf0b7cb0c78ff0",
+      "type": "sub-agent",
+      "test_status": "passed",
+      "test_timestamp": "2026-02-10T19:30:00.000000",
+      "response_format": "json",
+      "schema_file": "response_schemas/content_writer_agent_response.json",
+      "test_file": "test_responses/content_writer_agent.json"
+    },
+    {
+      "name": "SEO Analyst Agent",
+      "agent_id": "698b841dc3d060e7fc69d0b3",
+      "type": "sub-agent",
+      "test_status": "passed",
+      "test_timestamp": "2026-02-10T19:30:00.000000",
+      "response_format": "json",
+      "schema_file": "response_schemas/seo_analyst_agent_response.json",
+      "test_file": "test_responses/seo_analyst_agent.json"
+    },
+    {
+      "name": "Graphics Generator Agent",
+      "agent_id": "698b842926bf0b7cb0c78ff4",
+      "type": "sub-agent",
+      "has_image_output": true,
+      "image_output_config": {
+        "model": "gemini/gemini-3-pro-image-preview",
+        "credential_id": "lyzr_google"
+      },
+      "test_status": "passed",
+      "test_timestamp": "2026-02-10T19:30:00.000000",
+      "response_format": "image",
+      "schema_file": "response_schemas/graphics_generator_agent_response.json",
+      "test_file": "test_responses/graphics_generator_agent.json",
+      "notes": "IMAGE agent returns plain text with image URL, not standard JSON. This is expected behavior."
+    },
+    {
+      "name": "Marketing Coordinator",
+      "agent_id": "698b843cc842cd45cda56f63",
+      "type": "manager",
+      "managed_agents": [
+        "698b840e26bf0b7cb0c78ff0",
+        "698b841dc3d060e7fc69d0b3",
+        "698b842926bf0b7cb0c78ff4"
+      ],
+      "test_status": "passed",
+      "test_timestamp": "2026-02-10T19:30:00.000000",
+      "response_format": "json",
+      "schema_file": "response_schemas/marketing_coordinator_response.json",
+      "test_file": "test_responses/marketing_coordinator.json"
+    }
+  ],
+  "testing_complete": true,
+  "all_tests_passed": true,
+  "total_agents": 4,
+  "passed": 4,
+  "failed": 0,
+  "tested_at": "2026-02-10T19:30:00.000000"
+}

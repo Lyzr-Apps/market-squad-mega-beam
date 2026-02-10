@@ -1,0 +1,32 @@
+{
+  "agent_name": "SEO Analyst Agent",
+  "agent_id": "698b841dc3d060e7fc69d0b3",
+  "test_message": "Analyze SEO opportunities for a blog post about AI-powered marketing automation for small businesses. Provide keyword suggestions, meta tags, and an SEO score.",
+  "expected_purpose": "Performs SEO analysis, keyword research, and optimization recommendations",
+  "timestamp": "2026-02-10T19:19:25.010083",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "summary": "SEO analysis for a blog post on AI-powered marketing automation for small businesses, including keyword recommendations, meta tags, an SEO score, and actionable optimization strategies.",
+      "data": {
+        "seo_score": 85,
+        "primary_keywords": "AI marketing automation, marketing automation for small business",
+        "secondary_keywords": "AI-powered marketing, small business marketing, automated marketing, marketing automation tools",
+        "long_tail_keywords": "how to automate marketing with AI, best AI marketing automation for small business, AI marketing automation examples, marketing automation for startups, benefits of AI in marketing",
+        "meta_title": "AI Marketing Automation: Boost Small Business Growth",
+        "meta_description": "Discover how AI marketing automation can revolutionize your small business. Learn about the benefits, tools, and strategies to automate your marketing efforts and achieve significant growth. Implement AI-powered solutions for increased efficiency and ROI.",
+        "recommendations": "Incorporate primary and secondary keywords naturally throughout the content, especially in headings and subheadings. Ensure the content is well-structured with clear H1, H2, and H3 tags. Optimize image alt text with relevant keywords. Improve readability by using short paragraphs and bullet points. Include internal links to related blog posts and external links to reputable sources.",
+        "content_structure_notes": "Use H1 for the main title, H2 for key sections (e.g., Benefits, Tools, Strategies), and H3 for subsections. Ensure each heading includes relevant keywords.",
+        "linking_opportunities": "Link internally to other blog posts on marketing strategies, lead generation, and customer relationship management. Link externally to reputable sources like HubSpot, Marketo, or specific AI tool providers.",
+        "action_items": "1. Conduct thorough keyword research using tools like SEMrush or Ahrefs. 2. Optimize content with primary and secondary keywords. 3. Structure the blog post with clear headings and subheadings. 4. Add internal and external links. 5. Optimize images with alt text. 6. Promote the blog post on social media and relevant platforms."
+      }
+    },
+    "metadata": {
+      "agent_name": "SEO Analyst Agent",
+      "timestamp": "2024-05-09T14:30:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"summary\": \"SEO analysis for a blog post on AI-powered marketing automation for small businesses, including keyword recommendations, meta tags, an SEO score, and actionable optimization strategies.\",\n    \"data\": {\n      \"seo_score\": 85,\n      \"primary_keywords\": \"AI marketing automation, marketing automation for small business\",\n      \"secondary_keywords\": \"AI-powered marketing, small business marketing, automated marketing, marketing automation tools\",\n      \"long_tail_keywords\": \"how to automate marketing with AI, best AI marketing automation for small business, AI marketing automation examples, marketing automation for startups, benefits of AI in marketing\",\n      \"meta_title\": \"AI Marketing Automation: Boost Small Business Growth\",\n      \"meta_description\": \"Discover how AI marketing automation can revolutionize your small business. Learn about the benefits, tools, and strategies to automate your marketing efforts and achieve significant growth. Implement AI-powered solutions for increased efficiency and ROI.\",\n      \"recommendations\": \"Incorporate primary and secondary keywords naturally throughout the content, especially in headings and subheadings. Ensure the content is well-structured with clear H1, H2, and H3 tags. Optimize image alt text with relevant keywords. Improve readability by using short paragraphs and bullet points. Include internal links to related blog posts and external links to reputable sources.\",\n      \"content_structure_notes\": \"Use H1 for the main title, H2 for key sections (e.g., Benefits, Tools, Strategies), and H3 for subsections. Ensure each heading includes relevant keywords.\",\n      \"linking_opportunities\": \"Link internally to other blog posts on marketing strategies, lead generation, and customer relationship management. Link externally to reputable sources like HubSpot, Marketo, or specific AI tool providers.\",\n      \"action_items\": \"1. Conduct thorough keyword research using tools like SEMrush or Ahrefs. 2. Optimize content with primary and secondary keywords. 3. Structure the blog post with clear headings and subheadings. 4. Add internal and external links. 5. Optimize images with alt text. 6. Promote the blog post on social media and relevant platforms.\"\n    }\n  },\n  \"metadata\": {\n    \"agent_name\": \"SEO Analyst Agent\",\n    \"timestamp\": \"2024-05-09T14:30:00Z\"\n  }\n}"
+}

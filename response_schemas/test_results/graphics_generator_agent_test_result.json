@@ -1,0 +1,15 @@
+{
+  "agent_name": "Graphics Generator Agent",
+  "agent_id": "698b842926bf0b7cb0c78ff4",
+  "test_message": "Create a professional blog header image for an article about AI-powered marketing automation. Use modern, clean design with tech-inspired visuals.",
+  "expected_purpose": "Creates marketing visuals and graphics. IMAGE agent with image_output_config -- response uses {response, module_outputs} format.",
+  "timestamp": "2026-02-10T19:20:30.867310",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "raw_text": "Your professional blog header image for the article about AI-powered marketing automation has been created using a modern, clean design with tech-inspired visuals. The header features:\n\n- A futuristic background with blue and purple gradients\n- Subtle circuit board and neural network patterns\n- An abstract AI graphic (stylized brain/network nodes)\n- Floating digital marketing elements (charts, gears, email icons)\n- Bold, readable text: \"AI-Powered Marketing Automation\"\n- Minimalistic, professional, and visually balanced composition\n\nYou can view and download the blog header image here:\n[AI-Powered Marketing Automation Blog Header Image](https://url-shortner.studio.lyzr.ai/1f40006c)\n\nIf you need image resizing, alternative text overlays, or branding adjustments, let me know!"
+  },
+  "raw_response": "Your professional blog header image for the article about AI-powered marketing automation has been created using a modern, clean design with tech-inspired visuals. The header features:\n\n- A futuristic background with blue and purple gradients\n- Subtle circuit board and neural network patterns\n- An abstract AI graphic (stylized brain/network nodes)\n- Floating digital marketing elements (charts, gears, email icons)\n- Bold, readable text: \"AI-Powered Marketing Automation\"\n- Minimalistic, professional, and visually balanced composition\n\nYou can view and download the blog header image here:\n[AI-Powered Marketing Automation Blog Header Image](https://url-shortner.studio.lyzr.ai/1f40006c)\n\nIf you need image resizing, alternative text overlays, or branding adjustments, let me know!"
+}
